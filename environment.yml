@@ -1,0 +1,12 @@
+name: spoc2env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pykep=2.6.4
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - sgp4
+  - networkx

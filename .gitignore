@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+spoc2env/
+.env
+*.tmp
+kaggle.json
