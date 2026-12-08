@@ -1,34 +1,26 @@
-# Quantum Communications Constellations — ESA SPOC-2
+# Quantum Communications Constellations – ESA SpOC-2
 
-Multi-objective optimization of Walker satellite constellations for quantum key distribution.
+Zgjidhje për sfidën ESA SpOC-2: optimizim i konstelacioneve satelitore për komunikim kuantik.
 
-## Algorithm
+## Rezultati
+- **Score final: -6328.12** (hypervolume × 10000)
+- 100/100 vektorë të vlefshëm
+- Filloi me -6312.61, u përmirësua me algoritmit e ri
 
-Adaptive multi-operator evolutionary optimizer combining:
-- **BiteOpt** (hv_local, epsilon_orbit, restart modes) — hypervolume-guided local search
-- **MO-DE** — multi-objective differential evolution  
-- **Rover swap** — constellation topology perturbation
-- **Numba JIT** acceleration (~22x speedup)
+## Algoritmi
+- **MOEA/D** (Multi-Objective EA with Decomposition): kërkon njëkohësisht konfigurues të ndryshëm Walker
+- **Vlerësues i vektorizuar** (`fast_qkd.py`): ~100x më shpejt se funksioni zyrtar ESA
+- **Inicializim adaptiv** i (eta1, eta2): çdo gjeometri gjeneron kurbën e plotë kompromisesh
+- **Zgjedhje optimale** e 100 pikave (DP mbi hypervolume)
 
-Operators are selected adaptively based on hypervolume gain per evaluation.
+## Skedarët
+| Skedar | Përshkrim |
+|---|---|
+| `fast_qkd.py` | Vlerësuesi i shpejtë i vektorizuar |
+| `opt_qkd.py` | Optimizuesi MOEA/D |
+| `check_submission.py` | Verifikuesi zyrtar |
+| `submission.json` | Zgjidhja finale (100 vektorë) |
+| `notebooks/` | Notebook Kaggle me të gjitha hapat |
 
-## Results
-
-**Best Score (ESA Hypervolume): -6312.61**  
-Pareto front: 100 solutions, 2 objectives (coverage vs quantum link quality)
-
-## Environment
-
-```bash
-conda env create -f environment.yml
-conda activate spoc2env
-```
-
-## Files
-
-| File | Description |
-|------|-------------|
-| `optimize_adaptive.py` | Main optimization algorithm |
-| `constellations_udp.py` | ESA problem definition (UDP) |
-| `environment.yml` | Conda environment |
-| `notebooks/` | Kaggle notebook |
+## Ekzekutimi
+Notebook-u në `notebooks/` ekzekutohet direkt në Kaggle me dataset `spoc2data`.
