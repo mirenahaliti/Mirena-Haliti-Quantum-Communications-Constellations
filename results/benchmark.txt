@@ -1,0 +1,8 @@
+vectors: 100, feasible: 100
+official score: -6328.119536
+max |f1_official - f1_fast|: 3.331e-16
+udp.fitness (official), mean per call: 367.2 ms
+fast_qkd.prepare (geometry), mean:     12.5 ms
+fast_qkd eta + best 4 rovers, mean:    7.8 ms
+speed-up, one new (geometry, eta):     18.1x
+speed-up, one geometry with 91 etas:  46.2x (the official udp would also need a separate search over rover sets)
