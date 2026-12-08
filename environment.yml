@@ -1,0 +1,15 @@
+# Conda environment for the SpOC-2 Quantum Communications Constellations solver.
+# pykep 2.6.4 is only available from conda-forge (pip only ships pykep 3.x,
+# whose API is not compatible with the official ESA UDP).
+name: spoc2
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pykep=2.6.4
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - sgp4
+  - networkx
