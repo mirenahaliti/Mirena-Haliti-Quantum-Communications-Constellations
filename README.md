@@ -5,7 +5,6 @@ Zgjidhje për sfidën ESA SpOC-2: optimizim i konstelacioneve satelitore për ko
 ## Rezultati
 - **Score final: -6328.12** (hypervolume × 10000)
 - 100/100 vektorë të vlefshëm
-- Filloi me -6312.61, u përmirësua me algoritmit e ri
 
 ## Algoritmi
 - **MOEA/D** (Multi-Objective EA with Decomposition): kërkon njëkohësisht konfigurues të ndryshëm Walker
