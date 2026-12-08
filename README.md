@@ -14,7 +14,7 @@ Operators are selected adaptively based on hypervolume gain per evaluation.
 
 ## Results
 
-**Best Score (ESA Hypervolume): -6315.19**  
+**Best Score (ESA Hypervolume): -6312.61**  
 Pareto front: 100 solutions, 2 objectives (coverage vs quantum link quality)
 
 ## Environment
